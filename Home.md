@@ -15,3 +15,11 @@ A simple blogging platform. The idea is to keep it simple and to learn.
 * Ordering of the blogs.
 * Comments and reply for the blog.
 * User registration and profile management.
+
+### 3. Technologies
+* Front end 
+   - Angular 2
+   - Cordova for mobile app using HTML 5 and CSS
+   - Electron for desktop based application.
+* Back end - Node
+    - Creating RESTFUL APIS for CRUD operations of resources.
