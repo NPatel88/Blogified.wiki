@@ -11,11 +11,12 @@ A simple blogging platform. The idea is to keep it simple and to learn.
 * Delete.
 * Display it.
 
+
 ### 2. Next step
 * Ordering of the blogs.
 * Comments and reply for the blog.
 * User registration and profile management.
-
+* Forums
 ### 3. Technologies
 * Front end 
    - Angular 2
